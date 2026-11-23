@@ -1,14 +1,32 @@
 {
  "games": {
-  "https://ubg77.github.io/drift-dudes/": {
+  "https://ubg423.github.io/file/vietdp-games/games/t52025/plonky/": {
    "fails": 1,
    "hidden": false,
-   "last": "2026-11-15",
+   "last": "2026-11-23",
+   "protected": false,
+   "reason": "HTTP 404 (page gone)",
+   "since": "2026-11-23",
+   "title": "Plonky"
+  },
+  "https://ubg423.github.io/logos/2017/cricket17/cricket17.html": {
+   "fails": 1,
+   "hidden": false,
+   "last": "2026-11-23",
+   "protected": false,
+   "reason": "HTTP 404 (page gone)",
+   "since": "2026-11-23",
+   "title": "Google Cricket"
+  },
+  "https://ubg77.github.io/drift-dudes/": {
+   "fails": 2,
+   "hidden": true,
+   "last": "2026-11-23",
    "protected": false,
    "reason": "HTTP 404 (page gone)",
    "since": "2026-11-15",
    "title": "Drift Dudes"
   }
  },
- "updated": "2026-11-15"
+ "updated": "2026-11-23"
 }
