@@ -1,50 +1,59 @@
 {
  "games": {
   "https://ubg423.github.io/file/vietdp-games/games/t52025/plonky/": {
-   "fails": 4,
+   "fails": 5,
    "hidden": true,
-   "last": "2026-12-14",
+   "last": "2026-12-20",
    "protected": false,
    "reason": "HTTP 404 (page gone)",
    "since": "2026-11-23",
    "title": "Plonky"
   },
   "https://ubg423.github.io/logos/2017/cricket17/cricket17.html": {
-   "fails": 4,
+   "fails": 5,
    "hidden": true,
-   "last": "2026-12-14",
+   "last": "2026-12-20",
    "protected": false,
    "reason": "HTTP 404 (page gone)",
    "since": "2026-11-23",
    "title": "Google Cricket"
   },
   "https://ubg424.github.io/game/1.3/": {
-   "fails": 1,
-   "hidden": false,
-   "last": "2026-12-14",
+   "fails": 2,
+   "hidden": true,
+   "last": "2026-12-20",
    "protected": false,
    "reason": "HTTP 404 (page gone)",
    "since": "2026-12-14",
    "title": "Google Snake"
   },
   "https://ubg424.github.io/logos/2018/gnomes/gnomes18.html": {
-   "fails": 1,
-   "hidden": false,
-   "last": "2026-12-14",
+   "fails": 2,
+   "hidden": true,
+   "last": "2026-12-20",
    "protected": false,
    "reason": "HTTP 404 (page gone)",
    "since": "2026-12-14",
    "title": "Google Gnomes"
   },
   "https://ubg77.github.io/drift-dudes/": {
-   "fails": 5,
+   "fails": 6,
    "hidden": true,
-   "last": "2026-12-14",
+   "last": "2026-12-20",
    "protected": false,
    "reason": "HTTP 404 (page gone)",
    "since": "2026-11-15",
    "title": "Drift Dudes"
+  },
+  "https://zapgames.io/game/block-breaker/": {
+   "fails": 1,
+   "hidden": false,
+   "last": "2026-12-20",
+   "protected": false,
+   "reason": "HTTP 404 (page gone)",
+   "since": "2026-12-20",
+   "title": "Block Breaker"
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-20"
 }
